@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066269276866",
+    "project_id": "smart-account-manager",
+    "storage_bucket": "smart-account-manager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066269276866:android:9083a4a6ae8a6d9aad595b",
+        "android_client_info": {
+          "package_name": "com.example.smartaccountmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLYXJuXuEi13Jpq5vGC3QKPGLSvx_9o4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
